@@ -51,8 +51,8 @@ public class Player : MonoBehaviour
     // Esto se ejecuta en cada fotograma de fisica
     private void FixedUpdate()
     {
-        rb.AddForceX(moveAxis.x * moveForce);
-        //rb.linearVelocityX = moveAxis.x * moveForce;
+        //rb.AddForceX(moveAxis.x * moveForce);
+        rb.linearVelocityX = moveAxis.x * moveForce;
 
         if (doJump)
         {
@@ -67,8 +67,31 @@ public class Player : MonoBehaviour
         Gizmos.DrawSphere(groundTest.position, groundTestRadius);
     }
 
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.tag == "Enemy")
+        {
+            print("Ay dolor!");
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject.tag == "Door")
+        {
+            Puerta puerta = collision.gameObject.GetComponent<Puerta>();
+            puerta.Close();
+        }
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (collision.gameObject.tag == "Door")
+        {            
+            Puerta puerta = collision.gameObject.GetComponent<Puerta>();
+            puerta.Open();
+        }
+
         if (collision.gameObject.tag == "Coin")
         {
             // obtenemos el objeto moneda y los destruimos
