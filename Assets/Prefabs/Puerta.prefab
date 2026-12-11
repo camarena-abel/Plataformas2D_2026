@@ -105,9 +105,9 @@ GameObject:
   - component: {fileID: 4951218809369420554}
   - component: {fileID: 935262111186089996}
   - component: {fileID: 2592434691890131163}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Sprite
-  m_TagString: Untagged
+  m_TagString: Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

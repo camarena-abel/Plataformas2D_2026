@@ -7,6 +7,9 @@ TagManager:
   - Coin
   - Door
   - Enemy
+  - PlayerMelee
+  - PlayerMagic
+  - Wall
   layers:
   - Default
   - TransparentFX
@@ -14,8 +17,8 @@ TagManager:
   - Ground
   - Water
   - UI
-  - 
-  - 
+  - Wall
+  - Enemies
   - 
   - 
   - 

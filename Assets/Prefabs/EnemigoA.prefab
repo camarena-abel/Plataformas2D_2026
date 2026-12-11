@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3875683696601725077}
   - component: {fileID: 7322152602150224151}
   - component: {fileID: 3956120818924635125}
+  - component: {fileID: 4610581468693938532}
   m_Layer: 0
   m_Name: EnemigoA
   m_TagString: Enemy
@@ -46,7 +47,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -73,6 +74,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3be6060cc9f3d9c4c8c4a54e94d0bb3c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!95 &4610581468693938532
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 632761594910636283}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 186dbbdb3897f0f4a87f7d6734043084, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &3279790273964871230
 GameObject:
   m_ObjectHideFlags: 0
@@ -84,7 +107,7 @@ GameObject:
   - component: {fileID: 623142075699243744}
   - component: {fileID: 2166412237801344369}
   - component: {fileID: 1834570838669426065}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Circle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
